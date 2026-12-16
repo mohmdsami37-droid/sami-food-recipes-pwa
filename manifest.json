@@ -1,18 +1,22 @@
 
 {
+  "id": "./",
   "name": "SAMI Food Recipes",
   "short_name": "SAMI Recipes",
-  "description": "Delicious recipes from SAMI Food Recipes",
-  "start_url": "https://samifoodrecipes.blogspot.com/",
-  "scope": "https://samifoodrecipes.blogspot.com/",
+  "description": "SAMI Food Recipes - Delicious recipes anytime.",
+  "start_url": "./",
+  "scope": "./",
   "display": "standalone",
+  "orientation": "portrait",
   "background_color": "#ffffff",
   "theme_color": "#800020",
   "icons": [
     {
-      "src": "https://mohmdsami37-droid.github.io/sami-food-recipes-pwa/icon.svg",
+      "src": "./icon.svg",
       "sizes": "any",
-      "type": "image/svg+xml"
+      "type": "image/svg+xml",
+      "purpose": "any"
     }
   ]
 }
+
